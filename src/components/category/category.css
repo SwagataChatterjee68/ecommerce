@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* --- Container --- */
+.category-section {
+  @apply px-2 py-10 border-b border-gray-300 my-10 mb-10;
+}
+.category-wrapper {
+  @apply mb-10 2xl:max-w-7xl  md:max-w-6xl  mx-auto ;
+}
+
+.category-header {
+  @apply flex flex-col  mb-6;
+}
+
+.header p {
+  @apply text-[#FFA500]  font-semibold;
+}
+
+.category-header-title {
+  @apply flex items-center justify-between gap-4  mb-6;
+}
+
+.category-title {
+  @apply lg:text-[36px] font-semibold text-xl ;
+}
+
+/* --- Arrows --- */
+.arrow-buttons {
+  @apply flex items-center gap-2 ;
+}
+.arrow-btn {
+  @apply bg-[#FDFBD4] p-2 rounded-full text-[24px] hover:bg-[#FFA500] hover:text-white transition;
+}
+
+/* --- Slider --- */
+.category-slider {
+  @apply flex gap-6 overflow-x-auto scroll-smooth snap-x snap-mandatory;
+  scrollbar-width: none;
+}
+.category-slider::-webkit-scrollbar {
+  display: none;
+}
+
+/* --- Card --- */
+.category-card {
+  @apply flex flex-col items-center min-w-[150px] px-2 w-full border rounded-md py-10 cursor-pointer transition snap-start;
+}
+.category-card-hover {
+  @apply hover:bg-[#FF8400] hover:text-white;
+}
+.category-icon {
+  @apply text-4xl;
+}
+.category-name {
+  @apply mt-2 text-sm font-medium;
+}
+
+/* --- Header bar --- */
+.section-header-bar {
+  @apply w-[20px] h-[40px] rounded-[4px] bg-[#FFA500];
+}
+.header {
+  @apply flex items-center gap-2 mb-4;
+}

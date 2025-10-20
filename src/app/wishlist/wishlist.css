@@ -1,0 +1,52 @@
+
+@import "tailwindcss";
+
+.wishlist-section {
+  @apply max-w-7xl mx-auto px-3.5 py-32;
+}
+
+.wishlist-header {
+  @apply flex justify-between items-center mb-6;
+}
+.wishlist-title {
+  @apply text-xl font-semibold;
+}
+.move-all-btn-wishlist {
+  @apply text-sm px-4 py-2 border rounded hover:bg-gray-100 transition cursor-pointer;
+}
+
+.wishlist-grid {
+  @apply grid gap-6 sm:grid-cols-2 md:grid-cols-4;
+}
+
+.wishlist-card {
+  @apply relative rounded-lg overflow-hidden hover:shadow-lg transition bg-white;
+}
+.discount-badge-wishlist {
+  @apply absolute top-2 left-2 bg-[#FF4000] text-white text-xs px-2 py-1 rounded;
+}
+.remove-btn-wishlist {
+  @apply absolute top-2 right-2 bg-white rounded-full shadow p-2 hover:bg-gray-200 transition cursor-pointer;
+}
+.product-img-wishlist {
+  @apply w-full h-48 object-contain bg-[#FDFBD44A];
+}
+.add-to-cart-btn-wishlist {
+  @apply w-full cursor-pointer rounded bg-black text-white py-2 flex justify-center items-center gap-2 text-sm hover:bg-gray-800 transition;
+}
+.card-info-wishlist {
+  @apply py-2 mt-3 text-left;
+}
+.card-title-wishlist {
+  @apply text-sm font-medium;
+}
+.card-price-wishlist {
+  @apply text-[#DB4444] font-semibold mt-1;
+}
+.empty-text-wishlist {
+  @apply text-gray-600;
+}
+
+.see-all-btn-wishlist {
+  @apply border px-4 py-2 rounded hover:bg-gray-100 transition;
+}

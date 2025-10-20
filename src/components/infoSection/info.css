@@ -1,0 +1,22 @@
+/* styles/globals.css */
+@import "tailwindcss";
+  .info-section {
+    @apply flex flex-col max-w-7xl  mx-auto px-4 md:flex-row justify-evenly items-center gap-10 py-10 ;
+  }
+
+  .info-card {
+    @apply flex flex-col items-center text-center max-w-xs ;
+  }
+
+  .info-icon {
+    @apply md:w-7 md:h-7 opacity-100  text-white ;
+  }
+
+  .info-title {
+    @apply font-semibold text-lg mb-1;
+  }
+
+  .info-text {
+    @apply text-sm text-gray-500;
+  }
+

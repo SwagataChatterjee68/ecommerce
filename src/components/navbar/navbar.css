@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+/* --- Top Bar --- */
+.topbar {
+  @apply bg-black text-white px-3.5;
+}
+.topbar-text {
+  @apply text-center;
+}
+.topbar-highlight {
+  @apply font-semibold underline cursor-pointer;
+}
+.topbar-lang {
+  @apply absolute hidden  right-4 top-2 md:flex items-center space-x-1 cursor-pointer text-xs sm:text-sm;
+}
+
+/* --- Main Navbar --- */
+.mainNav {
+  @apply flex items-center 2xl:max-w-7xl md:max-w-6xl  mx-auto justify-between px-3.5 py-3 pt-10 sticky top-0 z-50;
+}
+.logo {
+  @apply text-xl md:text-2xl font-bold cursor-pointer;
+}
+
+/* Desktop Links */
+.nav-links {
+  @apply hidden md:flex items-center gap-6 lg:gap-10 font-normal text-[#000000] ;
+}
+.nav-link {
+  @apply cursor-pointer hover:text-black transition;
+}
+.nav-link-active {
+  @apply cursor-pointer border-b-1 border-b-gray-300 transition ;
+}
+
+/* Search + Icons */
+.search-box {
+  @apply hidden md:flex items-center bg-[#FDFBD4] rounded-md px-3 py-1 w-64;
+}
+.search-input {
+  @apply bg-transparent outline-none flex-1 text-sm;
+}
+.icon-btn-nav {
+  @apply relative text-xl cursor-pointer hover:text-yellow-500 transition;
+}
+.cart-icon {
+  @apply text-2xl;
+}
+.badge {
+  @apply absolute -top-2 -right-2 bg-red-600 text-white text-xs font-bold rounded-full h-5 w-5 flex items-center justify-center;
+}
+
+/* --- Mobile --- */
+.mobile-toggle {
+  @apply md:hidden text-2xl cursor-pointer;
+}
+.mobile-menu {
+  @apply md:hidden bg-white p-4 space-y-4 space-x-7 font-medium text-gray-800 shadow-md flex flex-col ;
+}
+.mobile-menu p, .mobile-menu a {
+  @apply cursor-pointer hover:text-black transition;
+}
+.mobile-search {
+  @apply flex items-center gap-2 bg-[#FDFBD4]  rounded-md px-2 py-1 mt-2;
+}
+.mobile-search input {
+  @apply flex-1 bg-transparent outline-none text-sm;
+}
